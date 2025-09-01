@@ -1,7 +1,7 @@
 # Lab 1: Task Squirrels
 
 **Author:** Juan-Esteban Valencia  
-**Z-Number:** [Your Z-Number Here]  
+**Z-Number:** 23688169 
 
 ## Overview
 Task Squirrels is an iOS app designed for parents to assign and track chores for their children.  
@@ -41,9 +41,11 @@ Users can create tasks, attach photos as proof of completion, and view where pho
 
 ## GIF Showing Implementation and it Functioning  
 
+![Task Squirrels Demo](demo.gif)
+
 ---
 
 ## Project Setup
 1. Clone the repository:
    ```bash
-   git clone [repository-link]
+   [git clone [repository-link]](https://github.com/FAU-Fall2025-iOS-Mobile-App/lab-1-Sevanode.git)
